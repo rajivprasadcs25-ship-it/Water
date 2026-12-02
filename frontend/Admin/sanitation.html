@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#064E3B">
+  <meta name="description" content="Review and update sanitation service requests for Jal Sewa.">
+  <title>Manage sanitation services | Jal Sewa</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="users.css"><link rel="stylesheet" href="complaints.css"><link rel="stylesheet" href="sanitation.css">
+  <script src="sanitation.js" defer></script><script src="profile.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to sanitation requests</a>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="../homepage/index.html" aria-label="Jal Sewa home"><span class="brand-mark" aria-hidden="true"><svg class="brand-symbol" viewBox="0 0 36 36"><path class="brand-drop" d="M18 3.5C14 9.1 7.5 16.2 7.5 22a10.5 10.5 0 0 0 21 0c0-5.8-6.5-12.9-10.5-18.5Z"/><path d="M13.5 23.5a4.6 4.6 0 0 0 4.6 4.6"/></svg></span><span>Jal<span class="brand-light"> Sewa</span></span></a>
+      <div class="workspace-label">SYSTEM ADMINISTRATION</div>
+      <nav class="side-nav" aria-label="Admin navigation">
+        <a class="nav-link" href="/Admin/index.html#overview"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="8" height="8" rx="1.5"/><rect x="13" y="3" width="8" height="5" rx="1.5"/><rect x="13" y="10" width="8" height="11" rx="1.5"/><rect x="3" y="13" width="8" height="8" rx="1.5"/></svg>Overview</a>
+        <a class="nav-link" href="/Admin/staff.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3.5 19c.3-3 2.3-4.5 5.5-4.5s5.2 1.5 5.5 4.5M16 5.5a3 3 0 0 1 0 5.8m1 3.2c2.2.5 3.4 2 3.5 4.5"/></svg>Manage Staff <span class="nav-count" id="staff-nav-count">01</span></a>
+        <a class="nav-link" href="/Admin/users.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c.4-3.5 2.8-5.5 7-5.5s6.6 2 7 5.5"/></svg>Manage user</a>
+        <a class="nav-link" href="/Admin/complaints.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v9a2.5 2.5 0 0 1-2.5 2.5H10l-5 4v-5.3a2.5 2.5 0 0 1-1-2Z"/><path d="M8 8h8m-8 4h5"/></svg>Complaints <span class="nav-count" id="complaint-nav-count">00</span></a>
+        <a class="nav-link" href="/Admin/index.html#water-data"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3C9 7.5 5.5 11 5.5 15a6.5 6.5 0 0 0 13 0c0-4-3.5-7.5-6.5-12Z"/><path d="M9.5 16c.2 1.3 1.1 2.2 2.5 2.5"/></svg>Water data</a>
+        <a class="nav-link is-active" href="/Admin/sanitation.html" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M6 7l1 13h10l1-13M9 7V4h6v3m-5 4v5m4-5v5"/></svg>Sanitation <span class="nav-count" id="request-nav-count">0</span></a>
+      </nav>
+      <div class="sidebar-bottom"><div class="team-card"><span class="team-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z"/><path d="m9 12 2 2 4-4"/></svg></span><div><strong>System secure</strong><small>All services operational</small></div><span class="online-dot"></span></div><a class="back-link" href="../homepage/index.html"><span>←</span> Back to Jal Sewa</a></div>
+    </aside>
+    <main class="main-area" id="main-content">
+      <header class="topbar"><button class="icon-button menu-button" id="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="sidebar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button><div class="breadcrumbs"><span>Jal Sewa</span><span aria-hidden="true">/</span><strong>Manage sanitation services</strong></div><div class="topbar-right"><div class="profile-control"><button class="profile-button" id="profile-button" type="button" aria-label="Open administrator profile" aria-haspopup="dialog" aria-expanded="false" aria-controls="profile-menu"><span class="avatar">SA</span><span class="profile-copy"><strong>System Admin</strong><small>Administrator</small></span><svg class="chevron" viewBox="0 0 20 20" aria-hidden="true"><path d="m6 8 4 4 4-4"/></svg></button><section class="profile-menu" id="profile-menu" role="dialog" aria-labelledby="profile-card-name" hidden><div class="profile-card-head"><span class="profile-card-avatar">SA</span><div class="profile-card-identity"><h2 id="profile-card-name">System Admin</h2><span>Administrator · Full system access</span></div></div><nav class="profile-menu-items" aria-label="Administrator account menu"><button class="profile-menu-item" id="settings-trigger" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="m19.4 15 .1.1a1.7 1.7 0 0 1-2.4 2.4l-.1-.1a1.7 1.7 0 0 0-2.9 1.2v.2a1.7 1.7 0 0 1-3.4 0v-.2a1.7 1.7 0 0 0-2.9-1.2l-.1.1a1.7 1.7 0 0 1-2.4-2.4l.1-.1a1.7 1.7 0 0 0-1.2-2.9H4a1.7 1.7 0 0 1 0-3.4h.2a1.7 1.7 0 0 0 1.2-2.9l-.1-.1a1.7 1.7 0 0 1 2.4-2.4l.1.1a1.7 1.7 0 0 0 2.9-1.2V2a1.7 1.7 0 0 1 3.4 0v.2a1.7 1.7 0 0 0 2.9 1.2l.1-.1a1.7 1.7 0 0 1 2.4 2.4l-.1.1a1.7 1.7 0 0 0 1.2 2.9h.2a1.7 1.7 0 0 1 0 3.4h-.2a1.7 1.7 0 0 0-1.2 2.9Z"/></svg><span>Settings</span></button><a class="profile-menu-item sign-out-item" href="/logout"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 17l5-5-5-5m5 5H3"/><path d="M12 3h6a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-6"/></svg><span>Sign Out</span></a></nav></section></div></div></header>
+      <div class="dashboard-content">
+        <section class="welcome-row"><div><div class="eyebrow"><span class="eyebrow-dot"></span><span id="current-date">SYSTEM ADMINISTRATION</span><span class="eyebrow-divider">/</span> FIELD SERVICES</div><h1>Manage sanitation services<span>.</span></h1><p class="welcome-copy">Review user requests and update their progress.</p></div><div class="area-card"><span class="area-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M6 7l1 13h10l1-13M9 7V4h6v3m-5 4v5m4-5v5"/></svg></span><span><small>OPEN REQUESTS</small><strong id="open-request-count">Loading…</strong></span><span class="area-status">LIVE</span></div></section>
+        <section class="management-section" aria-labelledby="sanitation-heading"><div class="section-heading"><div><span class="section-kicker">01 / FIELD SERVICES</span><h2 id="sanitation-heading">Sanitation requests</h2></div><div class="complaint-tools"><label class="users-search"><span class="sr-only">Search sanitation requests</span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.5"/><path d="m16 16 4.5 4.5"/></svg><input id="request-search" type="search" placeholder="Search requests" autocomplete="off"></label><label class="filter-select"><span class="sr-only">Filter requests by status</span><select id="request-filter"><option value="all">All statuses</option><option value="received">Received</option><option value="assigned">Assigned</option><option value="in_progress">In progress</option><option value="completed">Completed</option><option value="cancelled">Cancelled</option></select></label></div></div><p class="users-message" id="staff-message" role="status" aria-live="polite" hidden></p><p class="users-message" id="request-message" role="status" aria-live="polite">Loading sanitation requests…</p><div class="request-grid" id="request-list"></div></section>
+        <footer class="page-footer"><span>Jal Sewa · Water &amp; Sanitation Management</span><span>System administration <i></i> Secure workspace</span></footer>
+      </div>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

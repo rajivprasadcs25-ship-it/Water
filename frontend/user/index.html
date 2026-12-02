@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#064E3B">
+  <meta name="description" content="Your Jal Sewa water and sanitation services dashboard.">
+  <title>My services | Jal Sewa</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar" aria-label="Dashboard navigation">
+      <a class="brand" href="../homepage/index.html" aria-label="Jal Sewa home">
+        <span class="brand-mark" aria-hidden="true"><svg class="brand-symbol" viewBox="0 0 36 36"><path class="brand-drop" d="M18 3.5C14 9.1 7.5 16.2 7.5 22a10.5 10.5 0 0 0 21 0c0-5.8-6.5-12.9-10.5-18.5Z"/><path d="M13.5 23.5a4.6 4.6 0 0 0 4.6 4.6"/></svg></span>
+        <span>Jal<span class="brand-light"> Sewa</span></span>
+      </a>
+      <div class="nav-caption">YOUR SERVICES</div>
+      <nav class="side-nav">
+        <a class="nav-link is-active" href="#overview" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="8" height="8" rx="1"/><rect x="13" y="3" width="8" height="5" rx="1"/><rect x="13" y="10" width="8" height="11" rx="1"/><rect x="3" y="13" width="8" height="8" rx="1"/></svg><span>Overview</span></a>
+        <a class="nav-link" href="#water-supply"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8C9.1 7 5 11.1 5 15.2a7 7 0 0 0 14 0C19 11.1 14.9 7 12 2.8Z"/><path d="M9.1 15.6a3.2 3.2 0 0 0 3.2 3.2"/></svg><span>Water supply</span><span class="nav-live"></span></a>
+        <a class="nav-link" href="report.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2.8 20h18.4L12 3Z"/><path d="M12 9v4.5M12 17h.01"/></svg><span>Report an issue</span></a>
+        <a class="nav-link" href="sanitation.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11h16l-1.2 7.2a2 2 0 0 1-2 1.8H7.2a2 2 0 0 1-2-1.8L4 11Z"/><path d="M7 11V6.5A2.5 2.5 0 0 1 9.5 4h5A2.5 2.5 0 0 1 17 6.5V11M8 20v2m8-2v2"/></svg><span>Sanitation</span></a>
+        <a class="nav-link" href="#water-quality"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 7 3v5c0 4.8-3 8-7 10-4-2-7-5.2-7-10V6l7-3Z"/><path d="m9 12 2 2 4-4"/></svg><span>Water quality</span></a>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="help-card"><span class="help-icon" aria-hidden="true">?</span><strong>Need a hand?</strong><p>Our community team is here to help.</p><a href="mailto:help@jalsewa.example">Contact support <span aria-hidden="true"><svg class="ui-arrow ui-arrow-diagonal" viewBox="0 0 16 16"><path d="M4 12 12 4M5 4h7v7"/></svg></span></a></div>
+        <a class="back-link" href="../homepage/index.html"><span aria-hidden="true"><svg class="ui-arrow ui-arrow-back" viewBox="0 0 16 16"><path d="M13 8H3m0 0 5-5m-5 5 5 5"/></svg></span> Back to Jal Sewa</a>
+      </div>
+    </aside>
+
+    <main class="main-area" id="main-content">
+      <header class="topbar">
+        <button class="icon-button menu-button" id="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="sidebar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+        <div class="breadcrumbs"><span>Jal Sewa</span><span aria-hidden="true">/</span><strong>My services</strong></div>
+        <div class="topbar-actions"><span class="today-label" id="today-label">YOUR COMMUNITY DASHBOARD</span><div class="profile-control"><button class="profile-button" id="profile-toggle" type="button" aria-label="Open account profile" aria-haspopup="dialog" aria-expanded="false" aria-controls="profile-dropdown"><span class="avatar account-avatar">R</span><span class="profile-name">Rajiv Kushwaha</span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m6 8 4 4 4-4"/></svg></button><section class="profile-dropdown" id="profile-dropdown" role="dialog" aria-labelledby="profile-card-name" hidden>
+          <div class="profile-card-head"><span class="profile-card-avatar">R</span><div class="profile-card-identity"><h2 id="profile-card-name">Rajiv Kushwaha</h2><span>Member since 2026</span></div></div>
+          <nav class="profile-menu-items" aria-label="Account menu"><button class="profile-menu-item" id="profile-settings" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="m19.4 15 .1.1a1.7 1.7 0 0 1-2.4 2.4l-.1-.1a1.7 1.7 0 0 0-2.9 1.2v.2a1.7 1.7 0 0 1-3.4 0v-.2a1.7 1.7 0 0 0-2.9-1.2l-.1.1a1.7 1.7 0 0 1-2.4-2.4l.1-.1a1.7 1.7 0 0 0-1.2-2.9H4a1.7 1.7 0 0 1 0-3.4h.2a1.7 1.7 0 0 0 1.2-2.9l-.1-.1a1.7 1.7 0 0 1 2.4-2.4l.1.1a1.7 1.7 0 0 0 2.9-1.2V2a1.7 1.7 0 0 1 3.4 0v.2a1.7 1.7 0 0 0 2.9 1.2l.1-.1a1.7 1.7 0 0 1 2.4 2.4l-.1.1a1.7 1.7 0 0 0 1.2 2.9h.2a1.7 1.7 0 0 1 0 3.4h-.2a1.7 1.7 0 0 0-1.2 2.9Z"/></svg><span>Settings</span></button><a class="profile-menu-item sign-out-item" href="/logout"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 17l5-5-5-5m5 5H3"/><path d="M12 3h6a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-6"/></svg><span>Sign Out</span></a></nav>
+          <footer class="profile-card-footer"><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Privacy</a><span aria-hidden="true">&middot;</span><a href="https://cloud.google.com/terms" target="_blank" rel="noopener noreferrer">Terms</a></footer>
+        </section></div></div>
+      </header>
+
+      <div class="dashboard-content">
+        <section class="welcome-row" id="overview" aria-labelledby="welcome-title">
+          <div><div class="eyebrow"><span class="eyebrow-dot"></span> FRIDAY, 16 OCTOBER 2026 <span class="eyebrow-divider">/</span> GREENFIELD WARD 06</div><h1 id="welcome-title">Good morning, Rajiv<span>.</span></h1><p class="welcome-copy">Here&rsquo;s what&rsquo;s happening with services in your neighborhood.</p></div>
+          <button class="area-button" type="button" id="area-button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.2"/></svg><span><small>YOUR SERVICE AREA</small><strong>Greenfield Ward 06</strong></span><svg class="area-chevron" viewBox="0 0 20 20" aria-hidden="true"><path d="m6 8 4 4 4-4"/></svg></button>
+        </section>
+
+        <section class="status-strip" aria-label="Current service summary">
+          <article class="status-item status-water"><div class="status-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8C9.1 7 5 11.1 5 15.2a7 7 0 0 0 14 0C19 11.1 14.9 7 12 2.8Z"/><path d="M9.1 15.6a3.2 3.2 0 0 0 3.2 3.2"/></svg></div><div><span class="status-label">WATER SUPPLY</span><strong><span class="status-dot dot-amber"></span>Next supply tomorrow</strong><small>6:00 AM &ndash; 8:00 AM</small></div><a href="#water-supply" class="status-arrow" aria-label="View water schedule"><svg class="ui-arrow ui-arrow-diagonal" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5 4h7v7"/></svg></a></article>
+          <article class="status-item"><div class="status-icon icon-green"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4L19 6"/><circle cx="12" cy="12" r="9"/></svg></div><div><span class="status-label">WATER QUALITY</span><strong><span class="status-dot dot-green"></span>Safe to use</strong><small>Last checked 14 Oct</small></div><a href="#water-quality" class="status-arrow" aria-label="View water quality"><svg class="ui-arrow ui-arrow-diagonal" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5 4h7v7"/></svg></a></article>
+          <article class="status-item"><div class="status-icon icon-coral"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11h16l-1.2 7.2a2 2 0 0 1-2 1.8H7.2a2 2 0 0 1-2-1.8L4 11ZM7 11V6.5A2.5 2.5 0 0 1 9.5 4h5A2.5 2.5 0 0 1 17 6.5V11"/></svg></div><div><span class="status-label">SANITATION</span><strong><span class="status-dot dot-green"></span>All services on track</strong><small>Next collection: Saturday</small></div><a href="sanitation.html" class="status-arrow" aria-label="View sanitation services"><svg class="ui-arrow ui-arrow-diagonal" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5 4h7v7"/></svg></a></article>
+        </section>
+
+        <section class="section-block supply-section" id="water-supply" aria-labelledby="supply-heading">
+          <div class="section-heading"><div><span class="section-kicker">01 / WATER</span><h2 id="supply-heading">Water supply</h2></div><a class="text-action" href="report.html">Report a supply problem <span aria-hidden="true"><svg class="ui-arrow ui-arrow-diagonal" viewBox="0 0 16 16"><path d="M4 12 12 4M5 4h7v7"/></svg></span></a></div>
+          <div class="supply-grid">
+            <article class="panel schedule-panel">
+              <div class="panel-top"><div><span class="small-label">YOUR AREA SCHEDULE</span><h3>Greenfield Ward 06</h3></div><span class="schedule-badge"><span class="schedule-dot"></span> ON SCHEDULE</span></div>
+              <div class="schedule-time"><span class="time-day">SATURDAY <span>&middot;</span> 17 OCT</span><strong>6:00 <em>AM</em></strong><div class="time-track"><span></span></div><div class="time-range"><span>SUPPLY START</span><span>2 HOURS</span><span>8:00 AM</span></div></div>
+              <div class="schedule-note"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7.5"/><path d="M10 6v4l2.5 1.5"/></svg><span>Water is currently <strong>not running</strong> in your area.</span></div>
+            </article>
+            <article class="panel schedule-list-panel"><div class="panel-top"><div><span class="small-label">THIS WEEK</span><h3>Upcoming supply</h3></div><button class="quiet-button" id="week-toggle" type="button" aria-expanded="false">View week <svg class="ui-arrow ui-arrow-down" viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg></button></div><div class="upcoming-list" id="upcoming-list"><div class="upcoming-row"><span class="day-mark day-today">SAT</span><span class="upcoming-date"><strong>17 October</strong><small>Scheduled supply</small></span><span class="upcoming-time">6:00 AM</span><span class="row-state state-planned">UP NEXT</span></div><div class="upcoming-row"><span class="day-mark">MON</span><span class="upcoming-date"><strong>19 October</strong><small>Scheduled supply</small></span><span class="upcoming-time">6:00 AM</span><span class="row-state">SCHEDULED</span></div><div class="upcoming-row extra-schedule" hidden><span class="day-mark">WED</span><span class="upcoming-date"><strong>21 October</strong><small>Scheduled supply</small></span><span class="upcoming-time">6:00 AM</span><span class="row-state">SCHEDULED</span></div><div class="upcoming-row extra-schedule" hidden><span class="day-mark">FRI</span><span class="upcoming-date"><strong>23 October</strong><small>Scheduled supply</small></span><span class="upcoming-time">6:00 AM</span><span class="row-state">SCHEDULED</span></div></div></article>
+          </div>
+        </section>
+
+        <section class="section-block service-section" aria-labelledby="service-heading">
+          <div class="section-heading"><div><span class="section-kicker">02 / COMMUNITY</span><h2 id="service-heading">Services around you</h2></div><span class="updated-label"><span class="status-dot dot-green"></span> UPDATED TODAY</span></div>
+          <div class="service-grid">
+            <article class="service-card"><div class="service-card-head"><span class="service-symbol toilet-symbol"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11h16l-1.2 7.2a2 2 0 0 1-2 1.8H7.2a2 2 0 0 1-2-1.8L4 11ZM7 11V6.5A2.5 2.5 0 0 1 9.5 4h5A2.5 2.5 0 0 1 17 6.5V11M8 20v2m8-2v2"/></svg></span><span class="service-state"><span class="status-dot dot-green"></span>Available</span></div><span class="service-label">PUBLIC TOILETS</span><h3>Toilet cleaning</h3><p>Community facilities are cleaned on a regular schedule.</p><div class="service-card-bottom"><span>Last cleaned <strong>Today, 7:30 AM</strong></span><button type="button" class="request-link" data-service="Toilet cleaning">Request service <span aria-hidden="true"><svg class="ui-arrow ui-arrow-diagonal" viewBox="0 0 16 16"><path d="M4 12 12 4M5 4h7v7"/></svg></span></button></div></article>
+            <article class="service-card"><div class="service-card-head"><span class="service-symbol waste-symbol"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h11v11H3zM14 11h4l3 3v4h-7zM7 18a2 2 0 1 0 4 0m5 0a2 2 0 1 0 4 0M6 4h5M8 2v4"/></svg></span><span class="service-state"><span class="status-dot dot-green"></span>On schedule</span></div><span class="service-label">HOUSEHOLD WASTE</span><h3>Waste collection</h3><p>Doorstep collection is planned for your street this week.</p><div class="service-card-bottom"><span>Next pickup <strong>Saturday, 8:30 AM</strong></span><button type="button" class="request-link" data-service="Waste collection">Request service <span aria-hidden="true"><svg class="ui-arrow ui-arrow-diagonal" viewBox="0 0 16 16"><path d="M4 12 12 4M5 4h7v7"/></svg></span></button></div></article>
+            <article class="service-card"><div class="service-card-head"><span class="service-symbol drain-symbol"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16M4 10h16M4 15h16M4 20h16M7 3v19m5-19v19m5-19v19"/></svg></span><span class="service-state"><span class="status-dot dot-green"></span>Available</span></div><span class="service-label">DRAINS &amp; STREETS</span><h3>Drain maintenance</h3><p>Flag blocked drains or standing water for the field team.</p><div class="service-card-bottom"><span>Ward team <strong>Greenfield North</strong></span><button type="button" class="request-link" data-service="Drain maintenance">Request service <span aria-hidden="true"><svg class="ui-arrow ui-arrow-diagonal" viewBox="0 0 16 16"><path d="M4 12 12 4M5 4h7v7"/></svg></span></button></div></article>
+          </div>
+        </section>
+
+        <section class="section-block quality-section" id="water-quality" aria-labelledby="quality-heading">
+          <div class="section-heading"><div><span class="section-kicker">03 / HEALTH &amp; SAFETY</span><h2 id="quality-heading">Water quality</h2></div><span class="quality-check-date">LATEST COMMUNITY CHECK <strong>14 OCT 2026</strong></span></div>
+          <div class="quality-layout"><article class="quality-report panel"><div class="quality-report-top"><span class="quality-check-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 7 3v5c0 4.8-3 8-7 10-4-2-7-5.2-7-10V6l7-3Z"/><path d="m9 12 2 2 4-4"/></svg></span><span class="safe-badge"><span class="status-dot dot-green"></span> WITHIN SAFE RANGE</span></div><span class="small-label">GREENFIELD WARD 06 &middot; MUNICIPAL SUPPLY</span><h3>Water is safe to use</h3><p>The latest community check found the supply within the recommended safety range.</p><div class="quality-metrics"><div><span>Free chlorine</span><strong>0.4 <small>mg/L</small></strong><i class="metric-track"><i style="--metric:58%"></i></i><small>Recommended: 0.2&ndash;0.5 mg/L</small></div><div><span>pH level</span><strong>7.2 <small>pH</small></strong><i class="metric-track"><i style="--metric:64%"></i></i><small>Recommended: 6.5&ndash;8.5</small></div></div><button class="quality-report-link" id="quality-report-button" type="button">View latest report <span aria-hidden="true"><svg class="ui-arrow ui-arrow-diagonal" viewBox="0 0 16 16"><path d="M4 12 12 4M5 4h7v7"/></svg></span></button></article>
+            <aside class="tips-panel"><span class="small-label">EVERYDAY SAFETY</span><h3>Small habits, safer water.</h3><ul class="tips-list"><li><span class="tip-number">01</span><div><strong>Keep it covered</strong><p>Store drinking water in a clean, covered container.</p></div></li><li><span class="tip-number">02</span><div><strong>Use a clean scoop</strong><p>Avoid dipping hands or used cups into stored water.</p></div></li><li><span class="tip-number">03</span><div><strong>Notice a change?</strong><p>If water looks, smells, or tastes unusual, report it.</p></div></li></ul><a class="text-action" href="report.html?type=water-quality" data-quality-issue>Report a water concern <span aria-hidden="true"><svg class="ui-arrow ui-arrow-diagonal" viewBox="0 0 16 16"><path d="M4 12 12 4M5 4h7v7"/></svg></span></a></aside></div>
+        </section>
+
+        <footer class="dashboard-footer"><a class="footer-brand" href="../homepage/index.html">Jal<span> Sewa</span></a><span>Clear services. Healthier communities.</span><a href="mailto:help@jalsewa.example">Support &amp; feedback <span aria-hidden="true"><svg class="ui-arrow ui-arrow-diagonal" viewBox="0 0 16 16"><path d="M4 12 12 4M5 4h7v7"/></svg></span></a></footer>
+      </div>
+    </main>
+  </div>
+  <div class="mobile-scrim" id="mobile-scrim" hidden></div>
+  <section class="support-chat" id="support-chat" role="dialog" aria-labelledby="support-chat-title" aria-hidden="true" hidden>
+    <header class="support-chat-header">
+      <span class="support-chat-avatar" aria-hidden="true"><svg class="brand-symbol" viewBox="0 0 36 36"><path class="brand-drop" d="M18 3.5C14 9.1 7.5 16.2 7.5 22a10.5 10.5 0 0 0 21 0c0-5.8-6.5-12.9-10.5-18.5Z"/><path d="M13.5 23.5a4.6 4.6 0 0 0 4.6 4.6"/></svg></span>
+      <div><h2 id="support-chat-title">Jal Sewa support</h2><p>Here to help with your services</p></div>
+      <button class="support-chat-close" id="support-chat-close" type="button" aria-label="Close support chat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
+    </header>
+    <div class="support-chat-messages" id="support-chat-messages" role="log" aria-live="polite" aria-relevant="additions text">
+      <div class="chat-message chat-message-bot"><p>Hi! I can help with water schedules and quality, service requests and their status, sanitation options, water-saving tips, and urgent concerns. Ask me a question or choose a topic below.</p></div>
+    </div>
+    <div class="support-chat-suggestions" aria-label="Suggested questions">
+      <button type="button" data-chat-question="When is my next water supply?">Water schedule</button>
+      <button type="button" data-chat-question="How do I report a problem?">Report a problem</button>
+      <button type="button" data-chat-question="Track my recent requests">Track a request</button>
+      <button type="button" data-chat-question="Tell me about water quality">Water quality</button>
+      <button type="button" data-chat-question="What sanitation services can I request?">Sanitation options</button>
+      <button type="button" data-chat-question="How can I save water?">Save water</button>
+      <button type="button" data-chat-question="How can I contact support?">Contact support</button>
+    </div>
+    <form class="support-chat-form" id="support-chat-form">
+      <label class="visually-hidden" for="support-chat-input">Type your question</label>
+      <input id="support-chat-input" name="message" type="text" maxlength="300" placeholder="Type your question..." autocomplete="off" required>
+      <button type="submit" aria-label="Send message"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 4 17 8-17 8 3-8-3-8Z"/><path d="M7 12h14"/></svg></button>
+    </form>
+  </section>
+  <button class="support-chat-launcher" id="support-chat-launcher" type="button" aria-label="Open Jal Sewa support chat" aria-expanded="false" aria-controls="support-chat">
+    <svg class="chat-launcher-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11.5a7.5 7.5 0 0 1-7.5 7.5H6l-3 2v-6a7.5 7.5 0 1 1 17-3.5Z"/><path d="M8 11h8m-8 3h5"/></svg>
+    <span>Chat</span>
+  </button>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <dialog class="result-dialog" id="result-dialog" aria-labelledby="dialog-title"><button class="dialog-close icon-button" type="button" aria-label="Close dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button><span class="dialog-mark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></span><span class="small-label" id="dialog-kicker">REQUEST RECEIVED</span><h2 id="dialog-title">Thanks for letting us know.</h2><p id="dialog-copy">Your local service team has received your request.</p><div class="reference-number" id="reference-number"></div><button class="submit-button dialog-done" type="button">Done</button></dialog>
+</body>
+</html>

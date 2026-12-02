@@ -1,0 +1,16 @@
+.status-completed{padding:4px 8px;border-radius:4px;color:#4d845c;background:#edf5ed;font-size:8px}
+.status-cancelled{padding:4px 8px;border-radius:4px;color:#68776d;background:#edf0eb;font-size:8px}
+.request-done{padding:6px 8px;color:#67816b;font-size:9px;font-weight:600}
+.request-actions button:disabled{opacity:.55;cursor:wait}
+.request-assignment-row{align-items:stretch;flex-direction:column}
+.request-assignment{display:flex;width:100%;min-width:0;align-items:center;gap:6px}
+.request-assignment label{min-width:0;flex:1}
+.request-assignment select{width:100%;max-width:none;height:34px;padding:0 8px;box-sizing:border-box;border:1px solid var(--line);border-radius:5px;background:#fff;color:#586a60;font:10px var(--sans)}
+.request-assignment button{padding:6px 8px;border:1px solid var(--line);border-radius:5px;background:#fff;color:#457568;font-size:9px;font-weight:600;white-space:nowrap}
+.request-assignment button:hover{background:#f1f6ef}
+.request-assignment button:disabled{opacity:.55;cursor:not-allowed}
+html[data-theme="dark"] .status-completed{color:#b8d9bf;background:#263d32}
+html[data-theme="dark"] .status-cancelled{color:#c1cec5;background:#2c3932}
+html[data-theme="dark"] .request-done{color:#acd1b5}
+html[data-theme="dark"] .request-assignment select,html[data-theme="dark"] .request-assignment button{border-color:#40564d;background:#15231f;color:#d4e2d8;color-scheme:dark}
+html[data-theme="dark"] .request-assignment button:hover{background:#263d32}

@@ -1,0 +1,5 @@
+.refresh-button{min-height:34px;padding:0 12px;border:1px solid var(--line);border-radius:5px;background:var(--white);color:var(--teal);font:600 10px var(--sans);cursor:pointer}
+.refresh-button:hover{background:var(--mint)}
+.refresh-button:disabled{opacity:.6;cursor:wait}
+html[data-theme="dark"] .refresh-button{border-color:#40564d;background:#15231f;color:#c8d7ce}
+html[data-theme="dark"] .refresh-button:hover{background:#263d32}

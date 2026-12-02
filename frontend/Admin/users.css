@@ -1,0 +1,10 @@
+.users-search{display:flex;min-width:220px;height:35px;align-items:center;gap:8px;padding:0 10px;border:1px solid var(--line);border-radius:6px;background:#fff;color:#849189}.users-search svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:1.7}.users-search input{width:100%;border:0;outline:0;background:transparent;color:var(--ink);font:10.8px var(--sans)}.users-search:focus-within{border-color:#7aaa85;box-shadow:0 0 0 2px rgb(122 170 133 / 15%)}.users-message{padding:18px 15px;border:1px solid var(--line);border-radius:8px;background:#fff;color:#758278;font-size:10.8px}.users-message[hidden]{display:none}.users-signout{min-height:32px;padding:0 12px;border-radius:5px;background:#edf4eb;color:#3d6e5b;font-size:10px;text-decoration:none}.users-signout:hover{background:#e2eee0}.users-search input::-webkit-search-cancel-button{cursor:pointer}html[data-theme="dark"] .users-search,html[data-theme="dark"] .users-message{border-color:var(--line);background:#1b2b27;color:#b9c9bf}html[data-theme="dark"] .users-search input{color:#e8eee9}html[data-theme="dark"] .users-signout{background:#263d32;color:#d0e4d1}html[data-theme="dark"] .users-signout:hover{background:#304a3b}@media(max-width:760px){.users-search{width:100%}}
+.status-online{color:#3d8053;background:#e9f5eb}.status-offline{color:#778179;background:#eff1ed}html[data-theme="dark"] .status-online{color:#b8d9bf;background:#263d32}html[data-theme="dark"] .status-offline{color:#bcc8c0;background:#2c3932}
+body[data-account-type="users"] .table-wrap th{color:#64736a;font-size:9px}
+body[data-account-type="users"] .table-wrap td{font-size:11.5px}
+body[data-account-type="users"] .person-name small{color:#64736a;font-size:9.5px}
+body[data-account-type="users"] .role-chip,body[data-account-type="users"] .status-pill{font-size:9px}
+body[data-account-type="users"] .users-message{color:#58685f;font-size:12px}
+html[data-theme="dark"] body[data-account-type="users"] .table-wrap th,
+html[data-theme="dark"] body[data-account-type="users"] .person-name small{color:#c0cec5}
+html[data-theme="dark"] body[data-account-type="users"] .users-message{color:#d0ddd4}

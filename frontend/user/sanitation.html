@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#064E3B">
+  <meta name="description" content="Request a sanitation service from your Jal Sewa ward team.">
+  <title>Sanitation service | Jal Sewa</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="sanitation.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to sanitation request</a>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar" aria-label="Dashboard navigation">
+      <a class="brand" href="../homepage/index.html" aria-label="Jal Sewa home"><span class="brand-mark" aria-hidden="true"><svg class="brand-symbol" viewBox="0 0 36 36"><path class="brand-drop" d="M18 3.5C14 9.1 7.5 16.2 7.5 22a10.5 10.5 0 0 0 21 0c0-5.8-6.5-12.9-10.5-18.5Z"/><path d="M13.5 23.5a4.6 4.6 0 0 0 4.6 4.6"/></svg></span><span>Jal<span class="brand-light"> Sewa</span></span></a>
+      <div class="nav-caption">YOUR SERVICES</div>
+      <nav class="side-nav" aria-label="Your services">
+        <a class="nav-link" href="index.html#overview"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="8" height="8" rx="1"/><rect x="13" y="3" width="8" height="5" rx="1"/><rect x="13" y="10" width="8" height="11" rx="1"/><rect x="3" y="13" width="8" height="8" rx="1"/></svg><span>Overview</span></a>
+        <a class="nav-link" href="index.html#water-supply"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8C9.1 7 5 11.1 5 15.2a7 7 0 0 0 14 0C19 11.1 14.9 7 12 2.8Z"/><path d="M9.1 15.6a3.2 3.2 0 0 0 3.2 3.2"/></svg><span>Water supply</span><span class="nav-live"></span></a>
+        <a class="nav-link" href="report.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2.8 20h18.4L12 3Z"/><path d="M12 9v4.5M12 17h.01"/></svg><span>Report an issue</span></a>
+        <a class="nav-link is-active" href="sanitation.html" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11h16l-1.2 7.2a2 2 0 0 1-2 1.8H7.2a2 2 0 0 1-2-1.8L4 11Z"/><path d="M7 11V6.5A2.5 2.5 0 0 1 9.5 4h5A2.5 2.5 0 0 1 17 6.5V11M8 20v2m8-2v2"/></svg><span>Sanitation</span></a>
+        <a class="nav-link" href="index.html#water-quality"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 7 3v5c0 4.8-3 8-7 10-4-2-7-5.2-7-10V6l7-3Z"/><path d="m9 12 2 2 4-4"/></svg><span>Water quality</span></a>
+      </nav>
+      <div class="sidebar-bottom"><div class="help-card"><span class="help-icon" aria-hidden="true">?</span><strong>Need a hand?</strong><p>Our community team is here to help.</p><a href="mailto:help@jalsewa.example">Contact support <span aria-hidden="true"><svg class="ui-arrow ui-arrow-diagonal" viewBox="0 0 16 16"><path d="M4 12 12 4M5 4h7v7"/></svg></span></a></div><a class="back-link" href="../homepage/index.html"><span aria-hidden="true"><svg class="ui-arrow ui-arrow-back" viewBox="0 0 16 16"><path d="M13 8H3m0 0 5-5m-5 5 5 5"/></svg></span> Back to Jal Sewa</a></div>
+    </aside>
+    <main class="main-area" id="main-content">
+      <header class="topbar"><button class="icon-button menu-button" id="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="sidebar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button><div class="breadcrumbs"><span>Jal Sewa</span><span aria-hidden="true">/</span><strong>Sanitation service</strong></div><div class="topbar-actions"><span class="today-label">YOUR COMMUNITY SERVICES</span><div class="profile-control"><button class="profile-button" id="profile-toggle" type="button" aria-label="Open account profile" aria-haspopup="dialog" aria-expanded="false" aria-controls="profile-dropdown"><span class="avatar account-avatar">R</span><span class="profile-name">Rajiv Kushwaha</span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m6 8 4 4 4-4"/></svg></button><section class="profile-dropdown" id="profile-dropdown" role="dialog" aria-labelledby="profile-card-name" hidden><div class="profile-card-head"><span class="profile-card-avatar">R</span><div class="profile-card-identity"><h2 id="profile-card-name">Rajiv Kushwaha</h2><span>Jal Sewa member</span></div></div><nav class="profile-menu-items" aria-label="Account menu"><button class="profile-menu-item" id="profile-settings" type="button"><span>Settings</span></button><a class="profile-menu-item sign-out-item" href="/logout"><span>Sign Out</span></a></nav></section></div></div></header>
+      <div class="dashboard-content">
+        <section class="welcome-row"><div><div class="eyebrow"><span class="eyebrow-dot"></span> COMMUNITY SERVICES <span class="eyebrow-divider">/</span> GREENFIELD WARD 06</div><h1>Sanitation service<span>.</span></h1><p class="welcome-copy">Request a service for your home or neighborhood.</p></div><div class="area-button report-area"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.2"/></svg><span><small>YOUR SERVICE AREA</small><strong>Greenfield Ward 06</strong></span></div></section>
+        <section class="section-block sanitation-request-section" id="sanitation" aria-labelledby="sanitation-heading">
+          <div class="section-heading"><div><span class="section-kicker">01 / REQUEST A VISIT</span><h2 id="sanitation-heading">Sanitation service</h2></div><p class="heading-note">Request a service for your home or neighborhood.</p></div>
+          <div class="sanitation-layout"><div class="sanitation-intro"><span class="sanitation-mark"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 5 27.7 18.3 41 22l-13.3 3.7L24 39l-3.7-13.3L7 22l13.3-3.7L24 5Z"/><path d="m37 31 1.8 6.2L45 39l-6.2 1.8L37 47l-1.8-6.2L29 39l6.2-1.8L37 31Z"/></svg></span><span class="small-label">LOCAL SERVICES</span><h3>A cleaner neighborhood starts with a simple request.</h3><p>Choose a service and share where it&rsquo;s needed. The ward team will follow up with you.</p><div class="sanitation-tags"><span>Toilet cleaning</span><span>Waste collection</span><span>Drain maintenance</span></div></div>
+            <form class="panel sanitation-form" id="sanitation-form"><span class="small-label">REQUEST A SERVICE</span><label class="field-label" for="service-type">Service needed <span>*</span></label><select id="service-type" name="service" required><option value="" disabled selected>Choose a sanitation service</option><option>Public toilet cleaning</option><option>Household waste collection</option><option>Bulk waste pickup</option><option>Blocked drain maintenance</option><option>Standing water removal</option><option>Other sanitation concern</option></select><label class="field-label" for="service-address">Where is the service needed? <span>*</span></label><input id="service-address" name="address" type="text" placeholder="Street, landmark or address" required><label class="field-label" for="service-details">Additional details <span class="optional-label">OPTIONAL</span></label><textarea id="service-details" name="details" rows="3" maxlength="300" placeholder="Share any details that could help the team."></textarea><button class="submit-button" type="submit">Request service</button></form>
+          </div>
+        </section>
+        <footer class="dashboard-footer"><a class="footer-brand" href="../homepage/index.html">Jal<span> Sewa</span></a><span>Clear services. Healthier communities.</span><a href="mailto:help@jalsewa.example">Support &amp; feedback <span aria-hidden="true"><svg class="ui-arrow ui-arrow-diagonal" viewBox="0 0 16 16"><path d="M4 12 12 4M5 4h7v7"/></svg></span></a></footer>
+      </div>
+    </main>
+  </div>
+  <div class="mobile-scrim" id="mobile-scrim" hidden></div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <dialog class="result-dialog" id="result-dialog" aria-labelledby="dialog-title"><button class="dialog-close icon-button" type="button" aria-label="Close dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button><span class="dialog-mark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></span><span class="small-label" id="dialog-kicker">REQUEST RECEIVED</span><h2 id="dialog-title">Your service request is saved.</h2><p id="dialog-copy">Your ward team has received the service request.</p><div class="reference-number" id="reference-number"></div><button class="submit-button dialog-done" type="button">Done</button></dialog>
+</body>
+</html>

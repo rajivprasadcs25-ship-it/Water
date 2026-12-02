@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en" class="signup-document">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#123b3a">
+  <meta name="description" content="Create your Jal Sewa account.">
+  <title>Create account | Jal Sewa</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    const initialSystemTheme = matchMedia('(prefers-color-scheme: dark)');
+    document.documentElement.dataset.themePreference = 'system';
+    document.documentElement.dataset.theme = initialSystemTheme.matches ? 'dark' : 'light';
+  </script>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/intl-tel-input@25.10.1/build/css/intlTelInput.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/intl-tel-input@25.10.1/build/js/intlTelInput.min.js" defer></script>
+  <script src="slider.js" defer></script>
+  <script src="create-account.js" defer></script>
+</head>
+<body>
+  <main class="login-page signup-page">
+    <section class="welcome-panel" aria-label="Jal Sewa">
+      <div class="welcome-slides" aria-hidden="true">
+        <div class="welcome-slide welcome-slide-waterfall is-active"></div>
+        <div class="welcome-slide welcome-slide-lake"></div>
+        <div class="welcome-slide welcome-slide-river"></div>
+      </div>
+      <div class="welcome-shade" aria-hidden="true"></div>
+      <a class="brand" href="../homepage/index.html" aria-label="Jal Sewa home">
+        <span class="brand-mark" aria-hidden="true"><svg class="brand-symbol" viewBox="0 0 36 36"><path class="brand-drop" d="M18 3.5C14 9.1 7.5 16.2 7.5 22a10.5 10.5 0 0 0 21 0c0-5.8-6.5-12.9-10.5-18.5Z"/><path d="M13.5 23.5a4.6 4.6 0 0 0 4.6 4.6"/></svg></span>
+        <span>Jal<span class="brand-light"> Sewa</span></span>
+      </a>
+      <div class="welcome-copy">
+        <span class="eyebrow"><span class="eyebrow-dot"></span> START WITH A CLEARER VIEW</span>
+        <h1>Better water<br>starts <span>together.</span></h1>
+        <p>Bring your people and services into one place, and make every decision count.</p>
+      </div>
+      <div class="image-caption"><span class="caption-line"></span><span>BETTER SYSTEMS. HEALTHIER COMMUNITIES.</span></div>
+      <div class="welcome-slider" role="group" aria-label="Background image slider">
+        <div class="welcome-slide-indicators" role="group" aria-label="Choose a background image">
+          <button class="welcome-slide-indicator is-active" type="button" data-slide-to="0" aria-label="Show background image 1" aria-pressed="true"></button>
+          <button class="welcome-slide-indicator" type="button" data-slide-to="1" aria-label="Show background image 2" aria-pressed="false"></button>
+          <button class="welcome-slide-indicator" type="button" data-slide-to="2" aria-label="Show background image 3" aria-pressed="false"></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="form-panel" aria-labelledby="signup-title">
+      <a class="back-link" href="index.html"><span aria-hidden="true">←</span> Back to log in</a>
+      <div class="form-content">
+        <div class="form-heading">
+          <h2 id="signup-title">Create your account</h2>
+          <p>Set up your Jal Sewa workspace.</p>
+        </div>
+
+        <form id="signup-form" novalidate>
+          <label for="full-name">Full name</label>
+          <input id="full-name" name="full-name" type="text" autocomplete="name" placeholder="Your name" required>
+
+
+          <label class="signup-field-label" for="email">Email</label>
+          <input id="email" name="email" type="email" autocomplete="email" placeholder="you@gmail.com" required>
+
+          <label class="signup-field-label" for="phone">Phone number</label>
+          <div class="signup-phone">
+            <input id="phone" name="phone-national" type="tel" inputmode="numeric" autocomplete="tel" maxlength="15" pattern="[0-9]{1,15}" aria-describedby="phone-hint" placeholder="Your phone number" required>
+          </div>
+          <p class="phone-hint" id="phone-hint">Up to 15 digits</p>
+          <input id="phone-e164" name="phone" type="hidden">
+
+          <div class="password-label signup-password-label">
+            <label for="password">Password</label>
+          </div>
+          <div class="password-field">
+            <input id="password" name="password" type="password" autocomplete="new-password" placeholder="Create a password" required>
+            <button class="visibility-toggle" type="button" data-password-target="password" aria-label="Show password" aria-pressed="false">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 12s3.4-6 9.5-6 9.5 6 9.5 6-3.4 6-9.5 6-9.5-6-9.5-6Z"/><circle cx="12" cy="12" r="2.6"/></svg>
+            </button>
+          </div>
+          <div class="password-strength">
+            <div class="password-strength-meter" id="password-strength-meter" role="meter" aria-label="Password strength" aria-valuemin="0" aria-valuemax="4" aria-valuenow="0" aria-valuetext="No password entered">
+              <span data-strength-step></span><span data-strength-step></span><span data-strength-step></span><span data-strength-step></span>
+            </div>
+            <p class="password-strength-status" id="password-strength-status" aria-live="polite">Password strength: Not entered</p>
+          </div>
+
+          <div class="password-label signup-password-label signup-confirm-label">
+            <label for="confirm-password">Confirm password</label>
+          </div>
+          <div class="password-field">
+            <input id="confirm-password" name="confirm-password" type="password" autocomplete="new-password" placeholder="Enter your password again" required>
+            <button class="visibility-toggle" type="button" data-password-target="confirm-password" aria-label="Show password" aria-pressed="false">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 12s3.4-6 9.5-6 9.5 6 9.5 6-3.4 6-9.5 6-9.5-6-9.5-6Z"/><circle cx="12" cy="12" r="2.6"/></svg>
+            </button>
+          </div>
+
+          <button class="submit-button signup-submit" type="submit">Create account</button>
+          <p class="form-message" id="form-message" role="status" aria-live="polite"></p>
+        </form>
+
+        <p class="signup-prompt">Already have an account? <a href="index.html">Log in <span aria-hidden="true">↗</span></a></p>
+      </div>
+      <footer class="form-footer"><span>© 2026 JAL SEWA</span><a href="../homepage/index.html#contact">Need help?</a></footer>
+    </section>
+  </main>
+</body>
+</html>

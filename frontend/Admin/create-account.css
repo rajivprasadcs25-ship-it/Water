@@ -1,0 +1,5 @@
+.admin-account-warning{margin:12px 0 0;color:#7a8179;font-size:9px;line-height:1.6}
+.form-message.is-success{color:#397d58}
+.signup-submit:disabled{opacity:.65;cursor:wait}
+html[data-theme="dark"] .admin-account-warning{color:#aab8af}
+html[data-theme="dark"] .form-message.is-success{color:#9ed1aa}
